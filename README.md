@@ -42,6 +42,15 @@ I checked the market before building. The pain is real, but the space is crowded
 - **AI contact picker: 9 of 9 matches** with my hand-picked buyers
 - About 30 Clay credits used on the free plan
 
+![StaffScope scored table: 12 agencies with size, job count, points, score and tier](1-scored-table.png)
+*All 12 agencies scored and tiered in Clay (people columns hidden).*
+
+![StaffScope Tier A view: 7 agencies ready for outreach with the buyer title](2-tier-a.png)
+*The saved "Tier A" view: 7 agencies to contact first, with the buyer title picked by the AI contact picker (the two Dallas agencies were scored in a separate Google Maps tab).*
+
+![The AI contact picker prompt in Clay](3-ai-prompt.png)
+*The AI contact picker prompt: context, objective, step-by-step instructions, a fictional example and the contact list as input. It returns name, title and a one-sentence reason, and returns null instead of guessing when there are no contacts.*
+
 ---
 
 ## What I learned
