@@ -49,6 +49,7 @@ I checked the market before building. The pain is real, but the space is crowded
 *The saved "Tier A" view: 7 agencies to contact first, with the buyer title picked by the AI contact picker (the two Dallas agencies were scored in a separate Google Maps tab).*
 
 ![The AI contact picker prompt in Clay](3-ai-prompt.png)
+
 *The AI contact picker prompt: context, objective, step-by-step instructions, a fictional example and the contact list as input. It returns name, title and a one-sentence reason, and returns null instead of guessing when there are no contacts.*
 
 ---
