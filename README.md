@@ -39,7 +39,7 @@ I checked the market before building. The pain is real, but the space is crowded
 
 - **12 agencies scored: 7 Tier A · 3 Tier B · 2 Tier C**
 - **One filter changed everything:** requiring 5+ open nurse jobs raised the share of true healthcare staffing agencies from about **30% to about 70%**
-- **AI contact picker: 9 of 9 matches** with my hand-picked buyers
+- **AI contact picker: 8 of 9 matches** with my hand-picked buyers
 - About 30 Clay credits used on the free plan
 
 ![StaffScope scored table: 12 agencies with size, job count, points, score and tier](1-scored-table.png)
