@@ -3,7 +3,7 @@
 **Built in Clay · Find → Enrich → Score → Tier**
 *A GTM engineering practice project by Tanvi Thirunathan, December 2026*
 
-> **In one line:** I built a scored, tiered list of 12 US healthcare staffing agencies with the right buyer at each one. One hiring-signal filter raised list accuracy from about 30% to about 70%, and an AI contact picker I wrote matched my hand-picked buyers at 9 of 9 companies.
+> **In one line:** I built a scored, tiered list of 12 US healthcare staffing agencies with the right buyer at each one. One hiring-signal filter raised list accuracy from about 30% to about 70%, and an AI contact picker I wrote matched my hand-picked buyers at 8 of 9 companies.
 
 ---
 
